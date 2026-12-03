@@ -38,7 +38,7 @@ public class DiscordNotificationService {
                 "title", "\uD83D\uDD14 ĐƠN HÀNG MỚI",
                 "description",
                 """
-                        sMã đơn: %s
+                        Mã đơn: %s
                         Khách: %s
                         SĐT: %s
                         Gói đặt: %s
